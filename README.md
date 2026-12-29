@@ -57,6 +57,8 @@
 
 ### 14. [Civitai](https://civitai.com/) 👉 Civitai
 * Browse, share, and review custom AI art models
+### 15. [LobbyClip](https://www.lobbyclip.com/) 👉 jimmysenior
+* Two-photo AI hotel-lobby duo videos for friends, couples or pets; free photo-layout preview and paid 480p/720p MP4 output.
 
 
 # Foundamental models
